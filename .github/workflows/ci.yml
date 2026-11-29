@@ -1,0 +1,38 @@
+name: Python application checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: ${{ matrix.application }} (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        application: [0001-file-inventory]
+        python-version: ["3.11", "3.14"]
+    defaults:
+      run:
+        working-directory: applications/${{ matrix.application }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install application and development tools
+        run: python -m pip install ".[dev]"
+      - name: Run tests
+        run: python -m pytest
+      - name: Lint
+        run: python -m ruff check .
+      - name: Check formatting
+        run: python -m ruff format --check .
+      - name: Check types
+        run: python -m mypy
