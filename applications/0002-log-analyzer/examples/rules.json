@@ -1,0 +1,22 @@
+[
+  {
+    "id": "auth-failure",
+    "description": "Repeated authentication failures observed",
+    "service": "sshd",
+    "contains": "Failed password",
+    "threshold": 2
+  },
+  {
+    "id": "db-connection",
+    "description": "Repeated database connection failures observed",
+    "severity": "ERROR",
+    "contains": "Database connection failed",
+    "threshold": 2
+  },
+  {
+    "id": "disk-warning",
+    "description": "Disk capacity warning observed",
+    "severity": "WARNING",
+    "contains": "Disk utilization"
+  }
+]
