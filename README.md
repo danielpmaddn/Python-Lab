@@ -10,6 +10,7 @@ problem, requirements, implementation, validation, and limitations.
 | ID | Application | Purpose |
 |---|---|---|
 | 0001 | [File Inventory](applications/0001-file-inventory/) | Analyze filesystem contents and generate structured inventory reports |
+| 0002 | [Log File Analyzer](applications/0002-log-analyzer/) | Stream local logs, summarize events, and flag configurable patterns |
 
 Start with the application README for installation, a runnable example, and
 verification commands. Applications live under `applications/NNNN-name/` and

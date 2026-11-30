@@ -1,0 +1,4 @@
+2027-01-05T08:00:00Z INFO Application started
+2027-01-05T08:01:12Z WARN Disk utilization exceeds threshold
+2027-01-05T08:02:04Z ERROR Database connection failed
+2027-01-05T03:02:09-05:00 ERROR Database connection failed

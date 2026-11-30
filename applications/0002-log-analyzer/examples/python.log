@@ -1,0 +1,2 @@
+2027-01-05 08:15:00,123 - inventory.service - INFO - Inventory started
+2027-01-05 08:15:02,456 - inventory.database - ERROR - Connection failed

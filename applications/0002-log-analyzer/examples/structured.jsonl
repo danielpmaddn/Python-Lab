@@ -1,0 +1,2 @@
+{"timestamp":"2027-01-05T08:00:00Z","level":"INFO","message":"Application started","service":"inventory","host":"server01","pid":301}
+{"timestamp":"2027-01-05T08:02:09Z","level":"ERROR","message":"Database connection failed","service":"inventory","host":"server01"}
